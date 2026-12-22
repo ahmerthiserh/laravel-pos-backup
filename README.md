@@ -340,6 +340,6 @@ The package uses `POS_BACKUP_` as its environment variable prefix. Empty optiona
 | `POS_BACKUP_SCHEDULE_CRON` | Cron expression for automated backup | `'0 */6 * * *'` |
 | `POS_BACKUP_PRUNE_ENABLED` | Toggle automated retention pruning | `false` |
 | `POS_BACKUP_PRUNE_CRON` | Cron expression for automated pruning | `'30 2 * * *'` |
-## License
+## Contributing
 
-MIT. Contributions welcome: open an issue or pull request.
+Issues and pull requests are welcome.
